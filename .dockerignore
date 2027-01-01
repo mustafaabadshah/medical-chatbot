@@ -1,0 +1,15 @@
+# Keep secrets and local-only files out of the build context / image
+.env
+.env.*
+*.pem
+*.key
+.git
+.gitignore
+.devcontainer
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+.streamlit/secrets.toml
